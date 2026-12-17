@@ -1,0 +1,1014 @@
+{
+  "surveyed": "2026-12-18",
+  "fields": {
+    "target": "own-pc | sandbox | phone | apps (connectors, no GUI)",
+    "sees": "accessibility (UI tree as text, any text model) | screenshot (needs a vision model) | both | null",
+    "phone_control": "true: send tasks or watch from a phone out of the box; false: no; null: not stated",
+    "pipeline": "schedule | routine | replay (no model calls) | dag | eval",
+    "task_file": "markdown | skill_md | yaml",
+    "approvals": "true: asks before risky actions; null: not stated",
+    "hosted": "true: paid cloud service"
+  },
+  "projects": [
+    {
+      "id": "bytedance/UI-TARS-desktop",
+      "url": "https://github.com/bytedance/UI-TARS-desktop",
+      "stars": 39605,
+      "pushed": "2026-10-09",
+      "license": "Apache-2.0",
+      "archived": true,
+      "summary": "Multimodal agent stack with local and remote computer and browser operators",
+      "target": [
+        "own-pc",
+        "sandbox"
+      ],
+      "os": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "interface": [
+        "cli",
+        "web-ui",
+        "sdk",
+        "mcp"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": null,
+      "hosted": false,
+      "limits": "Repository archived (read-only since 2026-10)"
+    },
+    {
+      "id": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "stars": 36193,
+      "pushed": "2026-12-17",
+      "license": "MIT",
+      "archived": false,
+      "summary": "Sandboxes (macOS VMs, Linux, Windows) plus Cua Driver for native apps; benchmarks and trajectory export",
+      "target": [
+        "own-pc",
+        "sandbox"
+      ],
+      "os": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "interface": [
+        "cli",
+        "mcp",
+        "sdk"
+      ],
+      "sees": null,
+      "phone_control": null,
+      "phone_channels": [],
+      "pipeline": [
+        "eval"
+      ],
+      "task_file": [],
+      "approvals": true,
+      "hosted": false,
+      "limits": "macOS VMs need Apple silicon; background control only where app and OS allow; several old packages deprecated"
+    },
+    {
+      "id": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "stars": 32662,
+      "pushed": "2026-12-17",
+      "license": "Apache-2.0",
+      "archived": false,
+      "summary": "Team of bots on the Claude Code / Codex CLIs, each with a cloud desktop, local VM or this computer",
+      "target": [
+        "own-pc",
+        "sandbox"
+      ],
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "interface": [
+        "app",
+        "cli"
+      ],
+      "sees": null,
+      "phone_control": null,
+      "phone_channels": [],
+      "pipeline": [
+        "routine"
+      ],
+      "task_file": [
+        "markdown",
+        "yaml"
+      ],
+      "approvals": true,
+      "hosted": false,
+      "limits": "Ubuntu Xorg host control is opt-in beta; Wayland disabled"
+    },
+    {
+      "id": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "stars": 29198,
+      "pushed": "2026-12-17",
+      "license": "Apache-2.0",
+      "archived": false,
+      "summary": "Driver CLI and C library: reads the OS accessibility tree as JSON refs; no model inside",
+      "target": [
+        "own-pc"
+      ],
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "interface": [
+        "cli",
+        "mcp"
+      ],
+      "sees": "accessibility",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [
+        "skill_md"
+      ],
+      "approvals": false,
+      "hosted": false,
+      "limits": "Only what the accessibility tree exposes; ambiguous targets with several windows"
+    },
+    {
+      "id": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "stars": 24280,
+      "pushed": "2026-12-17",
+      "license": "MIT",
+      "archived": false,
+      "summary": "Voice and screen agent for the Mac: talk, it clicks",
+      "target": [
+        "own-pc"
+      ],
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "interface": [
+        "app",
+        "cli"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": null,
+      "hosted": false,
+      "limits": "macOS on Apple silicon; Windows and Linux in preview; no Intel Mac"
+    },
+    {
+      "id": "anthropics/claude-quickstarts",
+      "url": "https://github.com/anthropics/claude-quickstarts",
+      "stars": 22744,
+      "pushed": "2026-12-14",
+      "license": "MIT",
+      "archived": false,
+      "summary": "computer-use-demo: Linux desktop in Docker driven by the Claude API",
+      "target": [
+        "sandbox"
+      ],
+      "os": [
+        "linux"
+      ],
+      "interface": [
+        "web-ui",
+        "sdk"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": false,
+      "hosted": false,
+      "limits": "Beta; prompt injection from web pages and images"
+    },
+    {
+      "id": "simular-ai/Agent-S",
+      "url": "https://github.com/simular-ai/Agent-S",
+      "stars": 13229,
+      "pushed": "2026-12-17",
+      "license": "Apache-2.0",
+      "archived": false,
+      "summary": "Open computer-use agent framework and desktop app; paid Simular API runs a cloud computer",
+      "target": [
+        "own-pc",
+        "sandbox"
+      ],
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "interface": [
+        "app",
+        "sdk"
+      ],
+      "sees": "screenshot",
+      "phone_control": null,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": true,
+      "hosted": false,
+      "limits": "Open model scores 21.3% on OSWorld V2; the paid Sai API scores higher"
+    },
+    {
+      "id": "CursorTouch/Windows-MCP",
+      "url": "https://github.com/CursorTouch/Windows-MCP",
+      "stars": 13025,
+      "pushed": "2026-12-14",
+      "license": "MIT",
+      "archived": false,
+      "summary": "MCP server for Windows UI through UI Automation; remote mode",
+      "target": [
+        "own-pc"
+      ],
+      "os": [
+        "windows"
+      ],
+      "interface": [
+        "mcp"
+      ],
+      "sees": "accessibility",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": false,
+      "hosted": false,
+      "limits": "Python 3.14; cannot select part of a paragraph; types code as one block; no games; 0.2 to 0.5 s per action; remote mode needs bearer token and TLS"
+    },
+    {
+      "id": "bytebot-ai/bytebot",
+      "url": "https://github.com/bytebot-ai/bytebot",
+      "stars": 11091,
+      "pushed": "2025-09-12",
+      "license": "Apache-2.0",
+      "archived": true,
+      "summary": "Self-hosted Ubuntu desktop agent in Docker with task Web UI and REST API",
+      "target": [
+        "sandbox"
+      ],
+      "os": [
+        "linux"
+      ],
+      "interface": [
+        "rest",
+        "web-ui"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": false,
+      "hosted": false,
+      "limits": "Archived; last code 2025-09"
+    },
+    {
+      "id": "OthersideAI/self-operating-computer",
+      "url": "https://github.com/OthersideAI/self-operating-computer",
+      "stars": 10325,
+      "pushed": "2026-10-19",
+      "license": "MIT",
+      "archived": false,
+      "summary": "Lets a multimodal model operate the computer from screenshots",
+      "target": [
+        "own-pc"
+      ],
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "interface": [
+        "cli"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": false,
+      "hosted": false,
+      "limits": "Screenshot clicking only; best results need GPT-4o"
+    },
+    {
+      "id": "microsoft/UFO",
+      "url": "https://github.com/microsoft/UFO",
+      "stars": 10254,
+      "pushed": "2026-10-30",
+      "license": "MIT",
+      "archived": false,
+      "summary": "Windows agent (UFO2) and multi-device orchestration (Galaxy) with task graphs",
+      "target": [
+        "own-pc",
+        "phone"
+      ],
+      "os": [
+        "windows",
+        "linux",
+        "android"
+      ],
+      "interface": [
+        "sdk",
+        "mcp"
+      ],
+      "sees": "both",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [
+        "dag"
+      ],
+      "task_file": [
+        "yaml"
+      ],
+      "approvals": null,
+      "hosted": false,
+      "limits": "Deep integration only on Windows"
+    },
+    {
+      "id": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "stars": 7667,
+      "pushed": "2026-12-17",
+      "license": "Apache-2.0",
+      "archived": false,
+      "summary": "Personal agent across mail, calendar, Slack and web, asks before acting",
+      "target": [
+        "apps"
+      ],
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "interface": [
+        "app",
+        "mcp",
+        "rest",
+        "cli"
+      ],
+      "sees": null,
+      "phone_control": true,
+      "phone_channels": [
+        "app",
+        "telegram",
+        "whatsapp"
+      ],
+      "pipeline": [
+        "schedule"
+      ],
+      "task_file": [],
+      "approvals": true,
+      "hosted": false,
+      "limits": "Research preview; schedules run only while the host is on; desktop GUI control not stated"
+    },
+    {
+      "id": "Anil-matcha/suparagent",
+      "url": "https://github.com/Anil-matcha/suparagent",
+      "stars": 7353,
+      "pushed": "2026-12-17",
+      "license": "Apache-2.0",
+      "archived": false,
+      "summary": "Self-hosted agent team on Claude Code / Codex / Gemini CLI with sandboxes",
+      "target": [
+        "own-pc",
+        "sandbox"
+      ],
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "interface": [
+        "app",
+        "cli"
+      ],
+      "sees": null,
+      "phone_control": true,
+      "phone_channels": [
+        "android-app",
+        "telegram"
+      ],
+      "pipeline": [
+        "schedule",
+        "routine"
+      ],
+      "task_file": [
+        "markdown"
+      ],
+      "approvals": true,
+      "hosted": false,
+      "limits": "Experimental; unsigned installers; phone app Android only, no push"
+    },
+    {
+      "id": "agent-infra/sandbox",
+      "url": "https://github.com/agent-infra/sandbox",
+      "stars": 6463,
+      "pushed": "2026-12-15",
+      "license": "Apache-2.0",
+      "archived": false,
+      "summary": "One Docker container: browser, shell, files, VS Code, Jupyter, VNC",
+      "target": [
+        "sandbox"
+      ],
+      "os": [
+        "linux"
+      ],
+      "interface": [
+        "rest",
+        "sdk",
+        "mcp"
+      ],
+      "sees": null,
+      "phone_control": true,
+      "phone_channels": [
+        "vnc-in-browser"
+      ],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": false,
+      "hosted": false,
+      "limits": "Only the container, not your own PC"
+    },
+    {
+      "id": "yuruotong1/autoMate",
+      "url": "https://github.com/yuruotong1/autoMate",
+      "stars": 4013,
+      "pushed": "2026-12-07",
+      "license": "MIT",
+      "archived": false,
+      "summary": "Local automation hub exposed to agents over MCP, with phone web app",
+      "target": [
+        "own-pc"
+      ],
+      "os": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "interface": [
+        "mcp",
+        "rest"
+      ],
+      "sees": null,
+      "phone_control": true,
+      "phone_channels": [
+        "web-app"
+      ],
+      "pipeline": [
+        "schedule"
+      ],
+      "task_file": [],
+      "approvals": null,
+      "hosted": false,
+      "limits": "A hub for other agents more than a clicker; MCP needs a bearer token"
+    },
+    {
+      "id": "TurixAI/TuriX-CUA",
+      "url": "https://github.com/TurixAI/TuriX-CUA",
+      "stars": 3177,
+      "pushed": "2026-09-14",
+      "license": "MIT",
+      "archived": false,
+      "summary": "Desktop computer-use agent with Markdown skill playbooks",
+      "target": [
+        "own-pc"
+      ],
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "interface": [
+        "cli"
+      ],
+      "sees": "screenshot",
+      "phone_control": null,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [
+        "skill_md",
+        "markdown"
+      ],
+      "approvals": null,
+      "hosted": false,
+      "limits": "Multi-agent build supports macOS only; Windows on a branch"
+    },
+    {
+      "id": "AmberSahdev/Open-Interface",
+      "url": "https://github.com/AmberSahdev/Open-Interface",
+      "stars": 2757,
+      "pushed": "2026-11-18",
+      "license": "GPL-3.0",
+      "archived": false,
+      "summary": "Desktop app: any LLM drives keyboard and mouse",
+      "target": [
+        "own-pc"
+      ],
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "interface": [
+        "app"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": false,
+      "hosted": false,
+      "limits": "Screenshot-based; no API"
+    },
+    {
+      "id": "openai/openai-cua-sample-app",
+      "url": "https://github.com/openai/openai-cua-sample-app",
+      "stars": 1950,
+      "pushed": "2026-10-19",
+      "license": "MIT",
+      "archived": false,
+      "summary": "Sample labs for OpenAI's computer-use API with recorded replays",
+      "target": [
+        "sandbox"
+      ],
+      "os": [
+        "linux"
+      ],
+      "interface": [
+        "sdk",
+        "web-ui"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [
+        "replay"
+      ],
+      "task_file": [],
+      "approvals": false,
+      "hosted": false,
+      "limits": "A sample, not a product"
+    },
+    {
+      "id": "OpenAdaptAI/OpenAdapt",
+      "url": "https://github.com/OpenAdaptAI/OpenAdapt",
+      "stars": 1933,
+      "pushed": "2026-12-17",
+      "license": "MIT",
+      "archived": false,
+      "summary": "Wraps any agent with checked writes and compiled replay that needs no model calls",
+      "target": [
+        "own-pc"
+      ],
+      "os": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "interface": [
+        "cli",
+        "sdk",
+        "mcp"
+      ],
+      "sees": null,
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [
+        "replay"
+      ],
+      "task_file": [
+        "yaml"
+      ],
+      "approvals": true,
+      "hosted": false,
+      "limits": "Built for regulated web workflows"
+    },
+    {
+      "id": "e2b-dev/desktop",
+      "url": "https://github.com/e2b-dev/desktop",
+      "stars": 1588,
+      "pushed": "2026-12-17",
+      "license": "Apache-2.0",
+      "archived": false,
+      "summary": "Cloud Linux desktop sandbox with SDK and live stream",
+      "target": [
+        "sandbox"
+      ],
+      "os": [
+        "linux"
+      ],
+      "interface": [
+        "sdk"
+      ],
+      "sees": null,
+      "phone_control": true,
+      "phone_channels": [
+        "stream-url"
+      ],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": false,
+      "hosted": true,
+      "limits": "Paid cloud; one stream at a time"
+    },
+    {
+      "id": "domdomegg/computer-use-mcp",
+      "url": "https://github.com/domdomegg/computer-use-mcp",
+      "stars": 418,
+      "pushed": "2026-12-16",
+      "license": "MIT",
+      "archived": false,
+      "summary": "MCP server giving full control of the local computer",
+      "target": [
+        "own-pc"
+      ],
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "interface": [
+        "mcp"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": false,
+      "hosted": false,
+      "limits": "Full control with no guard; prompt-injection risk"
+    },
+    {
+      "id": "techgniouss/pdagent",
+      "url": "https://github.com/techgniouss/pdagent",
+      "stars": 15,
+      "pushed": "2026-11-04",
+      "license": "MIT",
+      "archived": false,
+      "summary": "Telegram bot that remote-controls a Windows PC, with Gemini computer use",
+      "target": [
+        "own-pc"
+      ],
+      "os": [
+        "windows"
+      ],
+      "interface": [
+        "telegram"
+      ],
+      "sees": "screenshot",
+      "phone_control": true,
+      "phone_channels": [
+        "telegram"
+      ],
+      "pipeline": [
+        "schedule",
+        "replay"
+      ],
+      "task_file": [],
+      "approvals": true,
+      "hosted": false,
+      "limits": "Windows only; agent mode needs Gemini; few users"
+    },
+    {
+      "id": "davo20019/aidaemon",
+      "url": "https://github.com/davo20019/aidaemon",
+      "stars": 6,
+      "pushed": "2026-12-15",
+      "license": "MIT",
+      "archived": false,
+      "summary": "Your computer from the phone: assistant, coding agents, terminals; computer use in Mac build",
+      "target": [
+        "own-pc"
+      ],
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "interface": [
+        "app",
+        "telegram",
+        "slack",
+        "discord",
+        "ssh"
+      ],
+      "sees": null,
+      "phone_control": true,
+      "phone_channels": [
+        "app",
+        "telegram",
+        "slack",
+        "discord"
+      ],
+      "pipeline": [
+        "schedule"
+      ],
+      "task_file": [
+        "markdown"
+      ],
+      "approvals": true,
+      "hosted": false,
+      "limits": "Desktop computer use only in the Mac build; few users"
+    },
+    {
+      "id": "minitap-ai/mobile-use",
+      "url": "https://github.com/minitap-ai/mobile-use",
+      "stars": 3477,
+      "pushed": "2026-12-08",
+      "license": "Apache-2.0",
+      "archived": false,
+      "summary": "Agent that operates an Android or iOS device in natural language",
+      "target": [
+        "phone"
+      ],
+      "os": [
+        "android",
+        "ios"
+      ],
+      "interface": [
+        "sdk"
+      ],
+      "sees": null,
+      "phone_control": null,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": null,
+      "hosted": false,
+      "limits": "Needs adb or the iOS toolchain on a host"
+    },
+    {
+      "id": "Core-Mate/OpenGUI",
+      "url": "https://github.com/Core-Mate/OpenGUI",
+      "stars": 1803,
+      "pushed": "2026-11-16",
+      "license": "NOASSERTION",
+      "archived": false,
+      "summary": "Android GUI agent framework",
+      "target": [
+        "phone"
+      ],
+      "os": [
+        "android"
+      ],
+      "interface": [],
+      "sees": null,
+      "phone_control": null,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": null,
+      "hosted": false,
+      "limits": "Android only; licence not declared"
+    },
+    {
+      "id": "CursorTouch/Android-MCP",
+      "url": "https://github.com/CursorTouch/Android-MCP",
+      "stars": 956,
+      "pushed": "2026-11-22",
+      "license": "MIT",
+      "archived": false,
+      "summary": "MCP server operating an Android device over adb, nothing installed on the device",
+      "target": [
+        "phone"
+      ],
+      "os": [
+        "android"
+      ],
+      "interface": [
+        "mcp"
+      ],
+      "sees": "accessibility",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": false,
+      "hosted": false,
+      "limits": "Android only; needs adb (USB or Wi-Fi)"
+    },
+    {
+      "id": "pockebot/openpocket",
+      "url": "https://github.com/pockebot/openpocket",
+      "stars": 852,
+      "pushed": "2026-07-09",
+      "license": "MIT",
+      "archived": false,
+      "summary": "Agent phone: operates an Android emulator or device, tasks by chat",
+      "target": [
+        "phone"
+      ],
+      "os": [
+        "android"
+      ],
+      "interface": [
+        "cli",
+        "telegram",
+        "discord",
+        "whatsapp"
+      ],
+      "sees": null,
+      "phone_control": true,
+      "phone_channels": [
+        "telegram",
+        "discord",
+        "whatsapp"
+      ],
+      "pipeline": [
+        "schedule"
+      ],
+      "task_file": [
+        "skill_md"
+      ],
+      "approvals": true,
+      "hosted": false,
+      "limits": "Android only"
+    },
+    {
+      "id": "api:anthropic-computer-use",
+      "url": "https://docs.claude.com",
+      "stars": null,
+      "pushed": null,
+      "license": null,
+      "archived": false,
+      "summary": "Claude API computer-use tool; you host the machine",
+      "target": [
+        "own-pc",
+        "sandbox"
+      ],
+      "os": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "interface": [
+        "api"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": false,
+      "hosted": true,
+      "limits": "Beta; one screenshot per step"
+    },
+    {
+      "id": "api:openai-computer-use",
+      "url": "https://developers.openai.com/api/docs/guides/tools-computer-use",
+      "stars": null,
+      "pushed": null,
+      "license": null,
+      "archived": false,
+      "summary": "Responses API computer-use tool for a browser or desktop you host",
+      "target": [
+        "own-pc",
+        "sandbox"
+      ],
+      "os": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "interface": [
+        "api"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": false,
+      "hosted": true,
+      "limits": "You run the machine"
+    },
+    {
+      "id": "api:gemini-computer-use",
+      "url": "https://ai.google.dev",
+      "stars": null,
+      "pushed": null,
+      "license": null,
+      "archived": false,
+      "summary": "Gemini computer use for browser, Android and desktop",
+      "target": [
+        "own-pc",
+        "sandbox",
+        "phone"
+      ],
+      "os": [
+        "windows",
+        "macos",
+        "linux",
+        "android"
+      ],
+      "interface": [
+        "api"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": false,
+      "hosted": true,
+      "limits": "Coordinates on a 0 to 999 grid"
+    },
+    {
+      "id": "api:simular-sai",
+      "url": "https://platform.simular.ai",
+      "stars": null,
+      "pushed": null,
+      "license": null,
+      "archived": false,
+      "summary": "Managed cloud computer that returns finished work",
+      "target": [
+        "sandbox"
+      ],
+      "os": [
+        "linux",
+        "windows",
+        "macos"
+      ],
+      "interface": [
+        "api"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": null,
+      "hosted": true,
+      "limits": "No step control; rate-limited"
+    },
+    {
+      "id": "api:amazon-nova-act",
+      "url": "https://aws.amazon.com",
+      "stars": null,
+      "pushed": null,
+      "license": null,
+      "archived": false,
+      "summary": "Browser agent API on AWS",
+      "target": [
+        "sandbox"
+      ],
+      "os": [],
+      "interface": [
+        "api"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": null,
+      "hosted": true,
+      "limits": "Browser only"
+    },
+    {
+      "id": "api:microsoft-foundry-computer-use",
+      "url": "https://azure.microsoft.com",
+      "stars": null,
+      "pushed": null,
+      "license": null,
+      "archived": false,
+      "summary": "Computer use inside Azure's agent service",
+      "target": [
+        "sandbox"
+      ],
+      "os": [
+        "windows"
+      ],
+      "interface": [
+        "api"
+      ],
+      "sees": "screenshot",
+      "phone_control": false,
+      "phone_channels": [],
+      "pipeline": [],
+      "task_file": [],
+      "approvals": null,
+      "hosted": true,
+      "limits": "Azure only"
+    }
+  ]
+}

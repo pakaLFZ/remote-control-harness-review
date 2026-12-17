@@ -1,0 +1,39 @@
+# Projects and hosted APIs
+
+Surveyed 2026-12-18. Phone = send tasks or watch from a phone out of the box. Pipeline = schedule, routine, replay with no model calls, task graph (dag) or evaluation. Sees = accessibility tree (a text-only model works) or screenshots (needs a vision model). "not stated" = the README does not say. Regenerate with `python3 screen.py --include-archived --markdown`.
+
+| Product | Stars | Target | OS | Interface | Sees | Phone | Pipeline | Task file | Approvals | Capability limit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [bytedance/UI-TARS-desktop (archived)](https://github.com/bytedance/UI-TARS-desktop) | 39.6k | own-pc, sandbox | windows, macos, linux | cli, web-ui, sdk, mcp | screenshot | no | no | no | not stated | Repository archived (read-only since 2026-10) |
+| [trycua/cua](https://github.com/trycua/cua) | 36.2k | own-pc, sandbox | macos, linux, windows | cli, mcp, sdk | not stated | not stated | eval | no | yes | macOS VMs need Apple silicon; background control only where app and OS allow; several old packages deprecated |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 32.7k | own-pc, sandbox | macos, windows, linux | app, cli | not stated | not stated | routine | markdown, yaml | yes | Ubuntu Xorg host control is opt-in beta; Wayland disabled |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 29.2k | own-pc | macos, windows, linux | cli, mcp | accessibility | no | no | skill_md | no | Only what the accessibility tree exposes; ambiguous targets with several windows |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 24.3k | own-pc | macos, windows, linux | app, cli | screenshot | no | no | no | not stated | macOS on Apple silicon; Windows and Linux in preview; no Intel Mac |
+| [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | 22.7k | sandbox | linux | web-ui, sdk | screenshot | no | no | no | no | Beta; prompt injection from web pages and images |
+| [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) | 13.2k | own-pc, sandbox | macos, windows, linux | app, sdk | screenshot | not stated | no | no | yes | Open model scores 21.3% on OSWorld V2; the paid Sai API scores higher |
+| [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 13.0k | own-pc | windows | mcp | accessibility | no | no | no | no | Python 3.14; cannot select part of a paragraph; types code as one block; no games; 0.2 to 0.5 s per action; remote mode needs bearer token and TLS |
+| [bytebot-ai/bytebot (archived)](https://github.com/bytebot-ai/bytebot) | 11.1k | sandbox | linux | rest, web-ui | screenshot | no | no | no | no | Archived; last code 2025-09 |
+| [OthersideAI/self-operating-computer](https://github.com/OthersideAI/self-operating-computer) | 10.3k | own-pc | macos, windows, linux | cli | screenshot | no | no | no | no | Screenshot clicking only; best results need GPT-4o |
+| [microsoft/UFO](https://github.com/microsoft/UFO) | 10.3k | own-pc, phone | windows, linux, android | sdk, mcp | both | no | dag | yaml | not stated | Deep integration only on Windows |
+| [n8n-io/nod](https://github.com/n8n-io/nod) | 7.7k | apps | macos, windows, linux | app, mcp, rest, cli | not stated | yes: app, telegram, whatsapp | schedule | no | yes | Research preview; schedules run only while the host is on; desktop GUI control not stated |
+| [Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent) | 7.4k | own-pc, sandbox | macos, windows, linux | app, cli | not stated | yes: android-app, telegram | schedule, routine | markdown | yes | Experimental; unsigned installers; phone app Android only, no push |
+| [agent-infra/sandbox](https://github.com/agent-infra/sandbox) | 6.5k | sandbox | linux | rest, sdk, mcp | not stated | yes: vnc-in-browser | no | no | no | Only the container, not your own PC |
+| [yuruotong1/autoMate](https://github.com/yuruotong1/autoMate) | 4.0k | own-pc | windows, macos, linux | mcp, rest | not stated | yes: web-app | schedule | no | not stated | A hub for other agents more than a clicker; MCP needs a bearer token |
+| [minitap-ai/mobile-use](https://github.com/minitap-ai/mobile-use) | 3.5k | phone | android, ios | sdk | not stated | not stated | no | no | not stated | Needs adb or the iOS toolchain on a host |
+| [TurixAI/TuriX-CUA](https://github.com/TurixAI/TuriX-CUA) | 3.2k | own-pc | macos, windows | cli | screenshot | not stated | no | skill_md, markdown | not stated | Multi-agent build supports macOS only; Windows on a branch |
+| [AmberSahdev/Open-Interface](https://github.com/AmberSahdev/Open-Interface) | 2.8k | own-pc | macos, windows, linux | app | screenshot | no | no | no | no | Screenshot-based; no API |
+| [openai/openai-cua-sample-app](https://github.com/openai/openai-cua-sample-app) | 1.9k | sandbox | linux | sdk, web-ui | screenshot | no | replay | no | no | A sample, not a product |
+| [OpenAdaptAI/OpenAdapt](https://github.com/OpenAdaptAI/OpenAdapt) | 1.9k | own-pc | windows, macos, linux | cli, sdk, mcp | not stated | no | replay | yaml | yes | Built for regulated web workflows |
+| [Core-Mate/OpenGUI](https://github.com/Core-Mate/OpenGUI) | 1.8k | phone | android |  | not stated | not stated | no | no | not stated | Android only; licence not declared |
+| [e2b-dev/desktop](https://github.com/e2b-dev/desktop) | 1.6k | sandbox | linux | sdk | not stated | yes: stream-url | no | no | no | Paid cloud; one stream at a time |
+| [CursorTouch/Android-MCP](https://github.com/CursorTouch/Android-MCP) | 956 | phone | android | mcp | accessibility | no | no | no | no | Android only; needs adb (USB or Wi-Fi) |
+| [pockebot/openpocket](https://github.com/pockebot/openpocket) | 852 | phone | android | cli, telegram, discord, whatsapp | not stated | yes: telegram, discord, whatsapp | schedule | skill_md | yes | Android only |
+| [domdomegg/computer-use-mcp](https://github.com/domdomegg/computer-use-mcp) | 418 | own-pc | macos, windows, linux | mcp | screenshot | no | no | no | no | Full control with no guard; prompt-injection risk |
+| [techgniouss/pdagent](https://github.com/techgniouss/pdagent) | 15 | own-pc | windows | telegram | screenshot | yes: telegram | schedule, replay | no | yes | Windows only; agent mode needs Gemini; few users |
+| [davo20019/aidaemon](https://github.com/davo20019/aidaemon) | 6 | own-pc | macos, windows, linux | app, telegram, slack, discord, ssh | not stated | yes: app, telegram, slack, discord | schedule | markdown | yes | Desktop computer use only in the Mac build; few users |
+| [api:anthropic-computer-use](https://docs.claude.com) | hosted | own-pc, sandbox | windows, macos, linux | api | screenshot | no | no | no | no | Beta; one screenshot per step |
+| [api:openai-computer-use](https://developers.openai.com/api/docs/guides/tools-computer-use) | hosted | own-pc, sandbox | windows, macos, linux | api | screenshot | no | no | no | no | You run the machine |
+| [api:gemini-computer-use](https://ai.google.dev) | hosted | own-pc, sandbox, phone | windows, macos, linux, android | api | screenshot | no | no | no | no | Coordinates on a 0 to 999 grid |
+| [api:simular-sai](https://platform.simular.ai) | hosted | sandbox | linux, windows, macos | api | screenshot | no | no | no | not stated | No step control; rate-limited |
+| [api:amazon-nova-act](https://aws.amazon.com) | hosted | sandbox |  | api | screenshot | no | no | no | not stated | Browser only |
+| [api:microsoft-foundry-computer-use](https://azure.microsoft.com) | hosted | sandbox | windows | api | screenshot | no | no | no | not stated | Azure only |
